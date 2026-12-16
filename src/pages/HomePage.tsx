@@ -119,7 +119,7 @@ export function HomePage() {
             <div className="lg:col-span-6">
               <div className="relative rounded-2xl border border-[var(--color-border)] bg-[var(--cabex-navy-900)] p-2 shadow-[var(--shadow-md)]">
                 <img
-                  src="/images/hero-certification.svg"
+                  src={`${import.meta.env.BASE_URL}images/hero-certification.svg`}
                   alt="Architecture d'audit et de certification ISO EURL CAB.EX Certification"
                   width={800}
                   height={500}

@@ -104,7 +104,7 @@ export function AboutPage() {
           <div className="lg:col-span-6">
             <div className="rounded-2xl border border-[var(--color-border)] bg-white p-3 shadow-[var(--shadow-sm)]">
               <img
-                src="/images/impartiality-audit.svg"
+                src={`${import.meta.env.BASE_URL}images/impartiality-audit.svg`}
                 alt="Gouvernance impartiale et audit documentaire CAB.EX Certification"
                 width={640}
                 height={480}
